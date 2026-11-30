@@ -1,0 +1,20 @@
+Лабораторная работа №16 — тесты (Java)
+
+1) Main.java
+Массив: [-4, -1, 2, 6, 9]
+Ожидаемый вывод:
+2: linear=2, binary=2
+3: linear=-1, binary=-1
+-4: linear=0, binary=0
+9: linear=4, binary=4
+Empty array, key=1: linear=-1, binary=-1
+
+2) Self.java
+Массив: [2, 7, 2, -1, 2]
+Ожидаемый вывод:
+key=2: count=3, firstIndex=0
+key=7: count=1, firstIndex=1
+key=9: count=0, firstIndex=-1
+Empty array, key=2: count=0, firstIndex=-1
+
+Фактический результат при запуске должен совпасть с ожидаемым.
